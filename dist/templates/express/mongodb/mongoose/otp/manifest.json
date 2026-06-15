@@ -1,0 +1,16 @@
+{
+  "name": "otp",
+  "dependencies": [
+    "nodemailer",
+    "@types/nodemailer"
+  ],
+  "instructions": [
+    "1. Add OTP endpoints to your main app:",
+    "   In src/index.ts or src/app.ts, add:",
+    "   import otpRoutes from './routes/otpRoutes.js';",
+    "   app.use('/api/otp', otpRoutes);",
+    "",
+    "2. Configure Nodemailer:",
+    "   Update src/services/otpService.ts with your SMTP credentials."
+  ]
+}
